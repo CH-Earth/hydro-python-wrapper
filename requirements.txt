@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+netCDF4
+pymoo
+spotpy
+cma
+mpi4py
+sceua==0.1.0
