@@ -186,6 +186,7 @@ Remove `--dry-run` **only after** the one-evaluation test and writable-path chec
 | Enhanced SCE-UA (sceua) | `sceua==0.1.0` + wrapper adapter | `run_sceua_calibration.py` | `--ngs` |
 | SHADE | Custom NumPy | `run_adaptive_de_calibration.py` | `--algorithm shade`, `--population-size`, `--memory-size`, `--p-best-rate` |
 | L-SHADE | Custom NumPy | `run_adaptive_de_calibration.py` | `--algorithm lshade`, `--population-size`, `--memory-size`, `--p-best-rate` |
+| Adaptive DE (DetPy) | `detpy` | `run_detpy_calibration.py` | — |
 
 All supported MPI adapters use the common `mpi4py` evaluation infrastructure; SPOTPY DDS supports sequential parameter evaluation only.
 

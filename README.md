@@ -14,6 +14,7 @@ A lightweight Python optimization interface for [SUMMA](https://github.com/CH-Ea
 | Differential Evolution (DE) | SciPy | Parallel population evaluation; deferred updating |
 | SHADE | Custom NumPy implementation | Parallel population evaluation |
 | L-SHADE | Custom NumPy implementation | Parallel population evaluation with population reduction |
+| Adaptive Differential Evolution (ADE) | DetPy | — |
 | CMA-ES | cma | Parallel population evaluation through the ask–tell interface |
 | SCE-UA | SPOTPY | Parallel complex evolution |
 | Enhanced SCE-UA | sceua-based adapter (Latin Hypercube Sampling and PCA-based population recovery) | Parallel evaluation during complex evolution |

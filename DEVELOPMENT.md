@@ -43,6 +43,7 @@ Slurm provides allocations and job steps; it does not generate candidate paramet
 | `python_wrapper/run_sceua_calibration.py` | **Required for enhanced SCE-UA.** Standalone `sceua` package runner with Latin Hypercube Sampling, PCA-based population recovery and external evaluation-budget control |
 | `python_wrapper/run_de_calibration.py` | **Required for DE.** SciPy differential evolution runner |
 | `python_wrapper/run_adaptive_de_calibration.py` | **Required for SHADE/L-SHADE.** NumPy-based adaptive DE implementation with success-history adaptation and optional linear population reduction |
+| `python_wrapper/run_detpy_calibration.py` | DetPy adaptive DE calibration runner |
 | `python_wrapper/run_cmaes_calibration.py` | **Required for CMA-ES.** CMA package runner |
 | `examples/settings/run_production_pool_MPI.sh` | Level 1 scheduler, node-local staging, resource accounting and job-step launch. |
 | `examples/settings/run_production_pool_worker_MPI.sh` | Per-calibration preparation, rank coordination, runner selection and verification. |
@@ -184,6 +185,7 @@ The principal shared operations are `evaluate_batch()` for generation-based sear
 | CMA-ES | cma | `run_cmaes_calibration.py` | Ask, evaluate batch, tell in proposal order. |
 | SHADE | NumPy / custom | `run_adaptive_de_calibration.py` | Frozen generation proposals, batch evaluation, then selection and adaptation. |
 | L-SHADE | NumPy / custom | `run_adaptive_de_calibration.py` | Same, with population reduction. |
+| Adaptive DE | DetPy | `run_detpy_calibration.py` | — |
 | Standard SCE-UA | spotpy | `algorithms/sceua.py` forwarding to `spotpy_dds.py` | Parallel complex evolution with coordinated evaluation budget and synchronization. |
 | Enhanced SCE-UA | sceua 0.1.0 / adapter | `run_sceua_calibration.py` | Batched complex evolution and recovery operations; synchronized population updates. |
 
